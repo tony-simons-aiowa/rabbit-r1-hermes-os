@@ -1,3 +1,5 @@
+![Hermes R1 OS](docs/banner.png)
+
 # Hermes R1 OS
 
 A [Hermes Agent](https://hermes-agent.nousresearch.com/) experience for the Rabbit R1 that feels like Hermes Desktop in your hand: a roster of your bots with animated avatars, streaming chat with live tool activity, approvals, hold-to-talk, themes — and a desktop **Studio** to customize all of it with a live emulator.
